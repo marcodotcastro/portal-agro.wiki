@@ -2,13 +2,13 @@
 
 ## Variáveis de Ambiente
 
-### Image Server
+### Servidor de Imagens
 - ENV['AWS_ACCESS_KEY_ID']
 - ENV['AWS_SECRET_ACCESS_KEY_ID']
 - ENV['AWS_REGION']
 - ENV['AWS_BUCKET']
 
-## Running
+## Executando
 
 * Clone o projeto
 * Instale o ruby 2.6.6
